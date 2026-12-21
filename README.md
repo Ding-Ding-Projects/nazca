@@ -223,3 +223,9 @@ At phone widths, the shell keeps its header, route stripe, and content in three
 explicit rows. The grouped dock becomes one safe-area-aware, touch-scrollable
 bottom row, while long titles and featured records wrap inside the viewport
 instead of widening the page.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
